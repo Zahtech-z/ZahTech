@@ -105,6 +105,15 @@ function AboutPage() {
           </h2>
           <div className="site-prose">
             <p>{copy.location}</p>
+            <p id="company-registration">
+              {copy.registration}{" "}
+              <a
+                className="underline underline-offset-2"
+                href="https://egov.maryland.gov/BusinessExpress/EntitySearch/BusinessInformation/W27367291"
+              >
+                {copy.registrationLink}
+              </a>
+            </p>
           </div>
         </BrandReveal>
       </div>
