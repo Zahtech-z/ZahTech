@@ -15,6 +15,8 @@ type AboutCopy = {
   disciplines: [Row, Row, Row, Row];
   locationHeading: [string, string];
   location: string;
+  registration: string;
+  registrationLink: string;
   cta: string;
   seoTitle: string;
   seoDescription: string;
@@ -79,6 +81,8 @@ export const aboutCopy: Record<Lang, AboutCopy> = {
     locationHeading: ["Based in Maryland.", "Building worldwide."],
     location:
       "ZahTech is based in Maryland and builds digital products for businesses and founders wherever they operate.",
+    registration: "ZahTech LLC is registered in Maryland under Department ID W27367291.",
+    registrationLink: "View the Maryland business record",
     cta: "Have a product to build?",
     seoTitle: "About ZahTech | Software, AI & Cloud Engineering",
     seoDescription:
@@ -142,6 +146,8 @@ export const aboutCopy: Record<Lang, AboutCopy> = {
     locationHeading: ["Basés dans le Maryland.", "Des projets sans frontières."],
     location:
       "ZahTech est basée dans le Maryland et crée des produits numériques pour les entreprises et les entrepreneurs, où qu’ils exercent leur activité.",
+    registration: "ZahTech LLC est immatriculée dans le Maryland sous le numéro W27367291.",
+    registrationLink: "Consulter la fiche au registre du Maryland",
     cta: "Un produit à créer ?",
     seoTitle: "À propos de ZahTech | Logiciels, IA et ingénierie cloud",
     seoDescription:
@@ -205,6 +211,8 @@ export const aboutCopy: Record<Lang, AboutCopy> = {
     locationHeading: ["Desde Maryland.", "Para todo el mundo."],
     location:
       "ZahTech tiene su sede en Maryland y desarrolla productos digitales para empresas y emprendedores, dondequiera que operen.",
+    registration: "ZahTech LLC está registrada en Maryland con el número W27367291.",
+    registrationLink: "Consultar la ficha en el registro de Maryland",
     cta: "¿Tienes un producto en mente?",
     seoTitle: "Acerca de ZahTech | Software, IA e ingeniería cloud",
     seoDescription:
